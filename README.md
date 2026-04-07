@@ -1,16 +1,23 @@
-## Hi there 👋
+# Adam Kutrik
+📍 Cockeysville, MD | 📧 akutrik1@gmail.com
 
-<!--
-**akutrik1/akutrik1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Recent Computer Science & Exercise Science graduate from Towson University 
+with a focus on data analytics and data science. I'm interested in using 
+data to answer real questions — especially in sports and performance contexts.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+Python (pandas, NumPy, scikit-learn, Matplotlib) · SQL · Excel · 
+Google Sheets · Jupyter Notebook · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚧 Currently Working On
+- **Orioles Pitching Analysis** — exploring whether individual pitch metrics 
+  (spin rate, velocity, pitch mix) correlate with overall pitcher efficiency
+- IBM Data Science Professional Certificate (Coursera)
+
+## 📂 Projects
+| Project | Description | Tools |
+|---|---|---|
+| [Orioles Pitching Analysis](#) | Correlation between pitch metrics and pitcher efficiency | Python, pandas |
+| [Powerlifting Prediction](#) | Regression model predicting competition totals | Python, scikit-learn |
+| [Training Dashboard](#) | Multi-sheet Excel dashboard for strength tracking | Excel |
+| [Student Info System](#) | Relational database with query UI | SQL |
