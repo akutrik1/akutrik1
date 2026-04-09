@@ -20,4 +20,3 @@ Google Sheets · Jupyter Notebook · Git
 | [Orioles Pitching Analysis](#) | Correlation between pitch metrics and pitcher efficiency | Python, pandas |
 | [Powerlifting Prediction](#) | Regression model predicting competition totals | Python, scikit-learn |
 | [Training Dashboard](#) | Multi-sheet Excel dashboard for strength tracking | Excel |
-| [Student Info System](#) | Relational database with query UI | SQL |
