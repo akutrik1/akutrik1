@@ -17,6 +17,6 @@ Google Sheets · Jupyter Notebook · Git
 ## 📂 Projects
 | Project | Description | Tools |
 |---|---|---|
-| [Orioles Pitching Analysis](#) | Correlation between pitch metrics and pitcher efficiency | Python, pandas |
-| [Powerlifting Prediction](#) | Regression model predicting competition totals | Python, scikit-learn |
+| [Orioles Pitching Analysis](https://github.com/akutrik1/orioles-pitching-analysis) | Correlation between pitch metrics and pitcher efficiency | Python, pandas |
+| [Powerlifting Prediction](https://github.com/akutrik1/powerlifting-prediction) | Regression model predicting competition totals | Python, scikit-learn |
 | [Training Dashboard](#) | Multi-sheet Excel dashboard for strength tracking | Excel |
